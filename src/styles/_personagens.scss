@@ -1,0 +1,92 @@
+@use "variaveis";
+
+.personagens {
+    max-width: 1000px;
+    margin: 0 auto 100px;
+    margin-top: 20px;
+    color: variaveis.$corDoTexto;
+
+    .title--big {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    @media (max-width: 768px) {
+        text-align: center;
+    }
+
+    &__container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+    &__tabs {
+        text-align: center;
+        margin-bottom: 20px;
+
+        .button__tabs {
+            border: none;
+            background-color: transparent;
+            color: variaveis.$corDoTexto;
+            padding: 8px 16px;
+            font-size: 20px;
+            cursor: pointer;
+            border-bottom: 1px solid transparent;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+
+            &:hover {
+                color: variaveis.$corBotao;
+                
+                border-bottom: 1px solid variaveis.$corBotao;
+            }
+
+
+            &--active {
+                color: variaveis.$corBotao;
+                font-weight: bold;
+                border-bottom: 1px solid variaveis.$corBotao;
+            }
+        }
+
+        &__item {
+            display: none;
+            align-items: center;
+            justify-content: space-around;
+            gap: 80px;
+
+            &--is-active {
+                display: flex;
+
+                @media (max-width: 768px) {
+                    display: block;
+                }
+            }
+
+            &__img {
+                max-width: 300px;
+                width: 100%;
+
+                @media (max-width: 768px) {
+                    max-width: 70%;
+                }
+            }
+
+            &__content {
+                margin: 0 auto;
+                text-align: left;
+                max-width: 500px;
+
+                .title {
+                    margin-bottom: 16px;
+                }
+
+                @media (max-width: 768px) {
+                    max-width: 80%;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naruto page</title>
+    <link rel="stylesheet" href="dist/css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container container">
+            <div class="header__logo">
+                <img src="./dist/images/logo.png" alt="logo">
+            </div>
+            <nav class="nav header__nav">
+                <button  class="nav__item" data-scroll="#inicio">Início</button>
+                <button class="nav__item" data-scroll="#sobre">Sobre</button>
+                <button class="nav__item" data-scroll="#conheca-os-personagens">Conheça os personagens</button>
+                <button class="nav__item" data-scroll="#onde-assistir">Onde assistir</button>
+            </nav>
+        </div>
+    </header>
+    <section id="inicio" class="hero">
+        <div class="hero__image">
+            <picture>
+                <img src="./dist/images/hero-image.jpg" alt="Poster Naruto">
+            </picture>
+        </div>
+        <div class="hero__overlay">
+            <div class="hero__content container">
+                <h3 class="title--big">Naruto</h3>
+                <p class="text--big">Conheça a historia de Naruto</p>
+                <div class="hero__actions">
+                    <button class="button button--primary" data-scroll="#onde-assistir">Assistir agora</button>
+                    <button class="button button--secondary" data-scroll="#sobre">Saiba mais</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="sobre" class="section section__about">
+        <div class="container">
+            <h2 class="title--small">Sobre</h2>
+            <div class="about__grid">
+                <div class="about__text">
+                    <p>
+                        Criado por <span>Masashi Kishimoto</span>, <span>Naruto</span> conta a história de Naruto Uzumaki, um jovem ninja da Vila da Folha que carrega dentro de si a poderosa Raposa de Nove Caudas.
+                        Rejeitado e temido na infância, ele sonha em se tornar Hokage, o líder mais forte e respeitado da vila.
+                        Ao lado de seus companheiros Sasuke e Sakura, Naruto enfrenta missões perigosas e inimigos cada vez mais poderosos.
+                    </p>
+                    <p>
+                        Durante sua jornada, ele aprende sobre amizade, dor, superação e o verdadeiro significado de força.
+                        Mesmo diante de grandes perdas e batalhas intensas, Naruto nunca abandona seus ideais.
+                        Sua determinação transforma não apenas seu destino, mas também o mundo ninja ao seu redor.
+                    </p>
+                </div>
+                <ul class="about__list">
+                    <li class="about__item">
+                        <span class="about__label">Autor:</span>
+                        "Masashi Kishimoto"
+                    </li>
+                    <li class="about__item">
+                        <span class="about__label">Duração:</span>
+                        720eps
+                    </li>
+                    <li class="about__item">
+                        <span class="about__label">Gênero:</span>
+                        Naruto é um anime do gênero Shounen
+                    </li>
+                    <li class="about__item">
+                        <span class="about__label">Classificação:</span>
+                        Naruto clássico +12
+                        Naruto Shippuden +14
+                    </li>
+                </ul>
+                <div class="about__media">
+                    <img src="./dist/images/konoha.webp" alt="foto de konoha">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="conheca-os-personagens" class="personagens">
+        <h2 class="title--big">Personagens</h2>
+        <div class="personagens__container">
+            <nav class="personagens__tabs">
+                <button data-tab-button="naruto" class="button__tabs button__tabs--active">
+                    Naruto
+                </button>
+                <button data-tab-button="sasuke" class="button__tabs">
+                    Sasuke
+                </button>
+                <button data-tab-button="sakura" class="button__tabs">
+                    Sakura
+                </button>
+                <button data-tab-button="kakashi" class="button__tabs">
+                    Kakashi
+                </button>
+            </nav>
+            <div class="personagens__tabs__itens">
+                <div data-tab-id="naruto" class="personagens__tabs__item personagens__tabs__item--is-active">
+                    <img class="personagens__tabs__item__img" src="dist/images/Naruto.jpg"alt="naruto">
+                    <div class="personagens__tabs__item__content">
+                        <h4 class="title">
+                            Naruto Uzumaki
+                        </h4>
+                        <p class="text--big">
+                            Naruto Uzumaki é o protagonista do anime e mangá Naruto, criado por Masashi Kishimoto.
+                        Desde o nascimento, ele carrega dentro de si a Raposa de Nove Caudas, uma poderosa criatura que atacou sua vila.
+                        Por causa disso, Naruto cresce sendo rejeitado e tratado com desconfiança pelos moradores da Vila da Folha.
+                        </p>
+                        <p class="text--big">
+                            Mesmo enfrentando solidão e preconceito, ele nunca desiste de seu sonho: tornar-se Hokage, o ninja mais forte e respeitado da vila.
+                        Determinado, barulhento e extremamente persistente, Naruto transforma sua dor em motivação para evoluir.
+                        </p>
+                        <p class="text--big">
+                            Ao lado de seus amigos Sasuke e Sakura, ele participa de missões perigosas e enfrenta inimigos cada vez mais fortes.
+                        Durante sua jornada, aprende o valor da amizade, do sacrifício e da empatia.
+                        </p>
+                        <p class="text--big">
+                            Com o tempo, Naruto amadurece, domina técnicas poderosas e conquista o respeito daqueles que antes o ignoravam.
+                            Sua maior força não é apenas seu poder, mas sua capacidade de acreditar nas pessoas e nunca abandonar seus ideais.
+                        </p>
+                    </div>
+                </div>
+                <div data-tab-id="sasuke" class="personagens__tabs__item">
+                    <img class="personagens__tabs__item__img" src="dist/images/sasuke.webp"alt="sasuke">
+                    <div class="personagens__tabs__item__content">
+                        <h4 class="title">
+                            Sasuke Uchiha
+                        </h4>
+                        <p class="text--big">
+                            Membro do clã Uchiha, ele presencia ainda criança o massacre de sua família, cometido por seu próprio irmão, Itachi.
+                        </p>
+                        <p class="text--big">
+                            Marcado pelo trauma e pelo desejo de vingança, Sasuke cresce determinado a se tornar forte o suficiente para derrotar o irmão.
+                            Frio, reservado e extremamente talentoso, ele rapidamente se destaca como um dos ninjas mais habilidosos de sua geração.
+                        </p>
+                        <p class="text--big">
+                            Ao lado de Naruto e Sakura, integra o Time 7, mas sua obsessão por poder o leva a abandonar a vila em busca de força.
+                            Durante sua jornada, Sasuke trilha um caminho sombrio, tomando decisões que o afastam de seus antigos amigos.
+                        </p>
+                        <p class="text--big">
+                            Com o tempo, ele descobre verdades ocultas sobre seu clã e sobre Itachi, o que transforma sua visão de mundo.
+                            Após enfrentar conflitos internos e batalhas decisivas, Sasuke busca redenção e um novo propósito.
+                        </p>
+                    </div>
+                </div>
+                <div data-tab-id="sakura" class="personagens__tabs__item">
+                    <img class="personagens__tabs__item__img" src="dist/images/Sakura.webp"alt="sakura">
+                    <div class="personagens__tabs__item__content">
+                        <h4 class="title">
+                            Sakura Haruno
+                        </h4>
+                        <p class="text--big">
+                            Integrante do Time 7 ao lado de Naruto e Sasuke, Sakura começa sua jornada como uma kunoichi insegura, mas muito inteligente.
+                        </p>
+                        <p class="text--big">
+                            Inicialmente movida por sua paixão por Sasuke, ela amadurece ao longo da história e passa a buscar força por si mesma.
+                            Treinada pela lendária ninja médica Tsunade, Sakura desenvolve habilidades impressionantes em ninjutsu médico e força sobre-humana.
+                        </p>
+                        <p class="text--big">
+                            Determinada e resiliente, ela se torna essencial em diversas batalhas, salvando inúmeras vidas com seu talento e coragem.
+                            Com o tempo, Sakura demonstra grande crescimento emocional, superando inseguranças e assumindo papel fundamental na guerra ninja.
+                        </p>
+                        <p class="text--big">
+                            Sua trajetória representa evolução, disciplina e a importância do esforço constante para alcançar seus objetivos.
+                        </p>
+                    </div>
+                </div>
+                <div data-tab-id="kakashi" class="personagens__tabs__item">
+                    <img class="personagens__tabs__item__img" src="dist/images/kakashi.webp"alt="kakashi">
+                    <div class="personagens__tabs__item__content">
+                        <h4 class="title">
+                            Kakashi Hatake
+                        </h4>
+                        <p class="text--big">
+                            Conhecido como “Ninja Copiador”, ele se destaca por sua inteligência, calma e domínio do Sharingan.
+                        </p>
+                        <p class="text--big">
+                            Desde jovem, Kakashi enfrentou grandes perdas, incluindo a morte de seu pai e de seus companheiros de equipe.
+                            Essas experiências moldaram sua personalidade reservada, mas também fortaleceram seu senso de responsabilidade.
+                        </p>
+                        <p class="text--big">
+                            Como líder do Time 7, ele se torna mentor de Naruto, Sasuke e Sakura, ensinando lições valiosas sobre trabalho em equipe e perseverança.
+                            Apesar de sua postura descontraída e do hábito de sempre chegar atrasado, Kakashi é um ninja extremamente habilidoso e estratégico.
+                        </p>
+                        <p class="text--big">
+                            Ao longo da história, demonstra lealdade à Vila da Folha e profunda preocupação com seus alunos.
+                            Sua trajetória é marcada por superação, sabedoria e um forte compromisso com a próxima geração de ninjas.
+                        </p>
+                    </div>
+                </div>
+    </section>
+    <section id="onde-assistir" class="section__watch" aria-labelledby="onde-assistir-titulo">
+        <div class="container">
+            <h2 id="onde-assistir-titulo" class="title--small">Onde Assistir</h2>
+            <div class="watch__provider">
+                <div class="provider watch__provider">
+                    <div class="provider__info">
+                        <img class="provider__logo" src="./dist/images/netflix2.png" alt="logo netflix">
+                        <h3 class="text--big">Netflix</h3>
+                        <p class="text--small">Assinatura</p>
+                    </div>
+                    <a class="button button--primary provider__cta" href="https://www.netflix.com/br/">Assista na Netflix</a>
+                </div>
+                <div class="provider watch__provider">
+                    <div class="provider__info">
+                        <img class="provider__logo" src="./dist/images/crunchyroll2.png" alt="logo crunchyroll">
+                        <h3 class="text--big">Crunchyroll</h3>
+                        <p class="text--small">Assinatura</p>
+                    </div>
+                    <a class="button button--secondary provider__cta" href="https://www.crunchyroll.com/pt-br">Assista na Crunchyroll</a>
+                </div>
+            </div>
+            <p class="text--small">Disponibilidade pode variar por região e data.</p>
+        </div>
+    </section>
+    <section class="faq">
+        <h2 class="title">Perguntas frequentes</h2>
+        <ul class="faq__questions">
+            <li class="faq__questions__item">
+                <div class="faq__questions__item__question" data-faq-question>
+                    Naruto é muito infantil ou fica mais sério com o tempo?
+                </div>
+                <div class="faq__questions__item__answer text--big">
+                    No começo, Naruto tem bastante humor e momentos mais leves, principalmente por causa da personalidade do protagonista. Porém, conforme a história avança, o anime fica cada vez mais sério, abordando temas como guerra, perda, vingança e amadurecimento. Em Naruto Shippuden, o tom é bem mais intenso e emocional.
+                </div>
+            </li>
+            <li class="faq__questions__item">
+                <div class="faq__questions__item__question" data-faq-question>
+                    Preciso assistir os fillers ou posso pular?
+                </div>
+                <div class="faq__questions__item__answer text--big">
+                    Não é obrigatório assistir aos fillers, já que eles não fazem parte da história principal do mangá. Muitas pessoas preferem pular para focar apenas na trama principal. No entanto, alguns fillers são divertidos e ajudam a desenvolver melhor certos personagens.
+                </div>
+            </li>
+            <li class="faq__questions__item">
+                <div class="faq__questions__item__question" data-faq-question>
+                    Qual a ordem certa para assistir Naruto?
+                </div>
+                <div class="faq__questions__item__answer text--big">
+                    Primeiro, assista Naruto (clássico), onde acompanhamos a infância e o início da jornada do protagonista.
+                    Em seguida, continue com Naruto Shippuden, que mostra a fase mais madura da história, com batalhas maiores e conflitos mais intensos.
+                    Os filmes são opcionais. Eles podem ser assistidos após determinados arcos da série, mas não são essenciais para entender a história principal.
+                </div>
+            </li>
+            <li class="faq__questions__item">
+                <div class="faq__questions__item__question" data-faq-question>
+                    Demora muito para a história ficar boa?
+                </div>
+                <div class="faq__questions__item__answer text--big">
+                    A história começa a ficar mais envolvente já nos primeiros arcos importantes, como o Exame Chunin. A partir daí, os conflitos ficam mais intensos e os personagens passam por grandes evoluções, tornando a experiência cada vez mais emocionante.
+                </div>
+            </li>
+        </ul>
+    </section>
+    <footer class="footer">
+        <div class="footer__container">
+            <img class="footer__logo" src="./dist/images/simbolo-konoha.webp" alt="simbolo konoha">
+            <ul class="footer__links">
+                <li class="footer__links__item">
+                    <a class="text--small" href="#">Termos e Condições de Uso</a>
+                </li>
+                <li class="footer__links__item">
+                    <a class="text--small" href="#">Política de privacidade</a>
+                </li>
+                <li class="footer__links__item">
+                    <a class="text--small" href="#">Proteção de Dados no Brasil</a>
+                </li>
+                <li class="footer__links__item">
+                    <a class="text--small" href="#">Anúncios personalizados</a>
+                </li>
+                <li class="footer__links__item">
+                    <a class="text--small" href="#">Dispositivos compatíveis</a>
+                </li>
+                <li class="footer__links__item">
+                    <a class="text--small" href="#">Ajuda</a>
+                </li>
+            </ul>
+            <p class="text--small">2026 © Felipi Gabriel - Projeto pessoal</p>
+        </div>
+    </footer>
+
+    <script src="./dist/js/scripts.js"></script>
+</body>
+</html>
